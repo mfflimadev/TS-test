@@ -1,0 +1,29 @@
+{
+  // As regras do TypeScript para este projeto, sem depender do @vue/tsconfig.
+  "compilerOptions": {
+    // O JavaScript moderno, o navegador e os módulos do Vite.
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    // O JavaScript até 2023 (o toSorted do agenda.ts é de 2023) e o navegador.
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    // Os tipos do Vite (por exemplo, o import do style.css).
+    "types": ["vite/client"],
+    // Enquanto a mudança não termina, os arquivos .js continuam valendo.
+    "allowJs": true,
+    // Só confere os tipos: quem gera o código é o Vite.
+    "noEmit": true,
+    // Deixa escrever import ... from './agenda.ts'.
+    "allowImportingTsExtensions": true,
+    // Obriga o "import type" para o que é só tipo.
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true
+  },
+  // Onde estão os arquivos do projeto.
+  "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.vue"]
+}
